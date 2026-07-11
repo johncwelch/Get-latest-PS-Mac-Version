@@ -103,6 +103,13 @@ function Get-LatestPSMacVersion {
           [Parameter(Mandatory = $false)][string]$cpuARCH
      )
 
+     #test to make sure this is running on a Mac, dump out if not
+     if (-Not $IsMacOS)
+		{
+		     Write-Output "This Script only runs on macOS, exiting"
+		     Exit-PSSession
+	}
+
      #this is mostly to avoid scope issues. It's also a real help for things that are sometimes an array and sometimes a string
 	#or a single json objecgt
      $PSLatestVersionInfo = $null
@@ -261,8 +268,8 @@ Export-ModuleMember -Function Get-LatestPSMacVersion
 # SIG # Begin signature block
 # MIIMgQYJKoZIhvcNAQcCoIIMcjCCDG4CAQMxDTALBglghkgBZQMEAgEwewYKKwYB
 # BAGCNwIBBKBtBGswaTA0BgorBgEEAYI3AgEeMCYCAwEAAAQQH8w7YFlLCE63JNLG
-# KX7zUQIBAAIBAAIBAAIBAAIBADAxMA0GCWCGSAFlAwQCAQUABCDC61Nv+rzDjLQN
-# pBNeg/TInAzpqGVHtQvc3vVUDXuOaKCCCawwggQEMIIC7KADAgECAggYeqmowpYh
+# KX7zUQIBAAIBAAIBAAIBAAIBADAxMA0GCWCGSAFlAwQCAQUABCCcSlWSjL/Mlza+
+# wUGnaUgo/Sfqxc9HCXneeYRyLXPiI6CCCawwggQEMIIC7KADAgECAggYeqmowpYh
 # DDANBgkqhkiG9w0BAQsFADBiMQswCQYDVQQGEwJVUzETMBEGA1UEChMKQXBwbGUg
 # SW5jLjEmMCQGA1UECxMdQXBwbGUgQ2VydGlmaWNhdGlvbiBBdXRob3JpdHkxFjAU
 # BgNVBAMTDUFwcGxlIFJvb3QgQ0EwHhcNMTIwMjAxMjIxMjE1WhcNMjcwMjAxMjIx
@@ -319,11 +326,11 @@ Export-ModuleMember -Function Get-LatestPSMacVersion
 # aW9uIEF1dGhvcml0eTETMBEGA1UECgwKQXBwbGUgSW5jLjELMAkGA1UEBhMCVVMC
 # CDj+3VBykqv0MAsGCWCGSAFlAwQCAaB8MBAGCisGAQQBgjcCAQwxAjAAMBkGCSqG
 # SIb3DQEJAzEMBgorBgEEAYI3AgEEMBwGCisGAQQBgjcCAQsxDjAMBgorBgEEAYI3
-# AgEVMC8GCSqGSIb3DQEJBDEiBCDr4q3x021bQtw1VbvUI2nTjiYzEtgEx3Xq9/dP
-# CnbT2zALBgkqhkiG9w0BAQEEggEAVjgfd+qOxu9H8PhBPIdm1g5UFtkF/GNtW/7W
-# jMNUGs/SjUt9sOBiWGMcaXnoHhzgHwVI3d+21kbu4ES6a+UQ4nExy0GnhByH1LTE
-# 1KQumo0ZCXBYYBWkLKViz4cONJjOV6PGKYh66AjAcuqEtI++QvyekFF1tJyDiGjn
-# XMy2ZVmFfvojNmzIuHh9nFn093Pu5pvz6HQ/ew9k3pRJfv+1Y/eljYu4dj+XMRdP
-# tRiHN8JvOaXPslrZF1pqsiHZnnL2NuqAIor5VYpwJuMSrYWbdYMTqWJJ2ZL5sabP
-# VxCihLrmgVkLNKzTNYFADoM7XlWH+NHlHfl/XofN+yxvPbjIRQ==
+# AgEVMC8GCSqGSIb3DQEJBDEiBCD9QcsGLPhzMhQ7+xPhm/S4UrX544QgiluWNNCh
+# LfTlrTALBgkqhkiG9w0BAQEEggEAsbhq1BLoyqenqBlQFgx1L/DBIwK879kmhIcn
+# WuRRnt2YWtWWb7WNPI+/SzLKhrbi5wzpxHKeJkOp7lBFa4jNj66DbzUT4etDQHb0
+# h1gfQGd5JDmb5ch/k76VohGNyphJEeKTpCMXDAT8eBeFlBsfbMnxfr9bdJYAvSe4
+# yF+n0Fo7BlzV2/0cAw5C/ESmEKSp2UcQin4W3ImDkvhyakZwfK7E8bt23G/ma1yb
+# +NwjMGx50S2NNrKi9rwgCCOHYFyAWuDGHkl7hVlVt3EVvBC54/awkRHCvOIG7r9j
+# 2iSyWBXZvH6pmNic9k6nOWFB8rGFTT2aCjdQmQVCoOoS75A+iA==
 # SIG # End signature block

@@ -8,7 +8,7 @@
 
 @{
 	RootModule = 'Get-LatestPSMacVersion.psm1'
-	ModuleVersion = '1.0'
+	ModuleVersion = '1.0.1'
 	GUID = 'b6338988-b378-4efd-be9b-5530621209b8'
 	Author = 'John C. Welch'
 	CompanyName = 'Bynkii.com'
@@ -89,7 +89,7 @@
 			# IconUri = ''
     
 			# ReleaseNotes of this module
-			ReleaseNotes = 'First module release'
+			ReleaseNotes = 'added platform check to make sure it is running on macOS'
     
 			# Prerelease string of this module
 			# Prerelease = ''
@@ -114,8 +114,8 @@
 # SIG # Begin signature block
 # MIIMgQYJKoZIhvcNAQcCoIIMcjCCDG4CAQMxDTALBglghkgBZQMEAgEwewYKKwYB
 # BAGCNwIBBKBtBGswaTA0BgorBgEEAYI3AgEeMCYCAwEAAAQQH8w7YFlLCE63JNLG
-# KX7zUQIBAAIBAAIBAAIBAAIBADAxMA0GCWCGSAFlAwQCAQUABCAPZU+U477hTvDO
-# waUUmMb5XP7nZrVoOOZd6PRQXZZCCaCCCawwggQEMIIC7KADAgECAggYeqmowpYh
+# KX7zUQIBAAIBAAIBAAIBAAIBADAxMA0GCWCGSAFlAwQCAQUABCAf4Q4/s5hn6807
+# Ju445ITWtYlZMth/06YL4UcFOmGXGqCCCawwggQEMIIC7KADAgECAggYeqmowpYh
 # DDANBgkqhkiG9w0BAQsFADBiMQswCQYDVQQGEwJVUzETMBEGA1UEChMKQXBwbGUg
 # SW5jLjEmMCQGA1UECxMdQXBwbGUgQ2VydGlmaWNhdGlvbiBBdXRob3JpdHkxFjAU
 # BgNVBAMTDUFwcGxlIFJvb3QgQ0EwHhcNMTIwMjAxMjIxMjE1WhcNMjcwMjAxMjIx
@@ -172,11 +172,11 @@
 # aW9uIEF1dGhvcml0eTETMBEGA1UECgwKQXBwbGUgSW5jLjELMAkGA1UEBhMCVVMC
 # CDj+3VBykqv0MAsGCWCGSAFlAwQCAaB8MBAGCisGAQQBgjcCAQwxAjAAMBkGCSqG
 # SIb3DQEJAzEMBgorBgEEAYI3AgEEMBwGCisGAQQBgjcCAQsxDjAMBgorBgEEAYI3
-# AgEVMC8GCSqGSIb3DQEJBDEiBCAOjLt2qySAhpqxQAqrHFpYjJdmNC+A7+MeMPKe
-# BSghnTALBgkqhkiG9w0BAQEEggEAoEEsn7aZ4nWyXRdMhNaRlJJmcW2dq6nfCyYR
-# AGtZjZCSeMYOTaWyaeGSPoRMUjoDOYbtF+dLOcgDSEjxn29z1GsjaBY3HRbOuj35
-# wQoXPL4U/sHbzULWaQ35n+rj17jTS6vREzHC5yFr3PnU+IezbhqoTFOZ9t5Lc3l+
-# 9lRdfWVtFqxk06iba8hMWMSJ4M4MndU2ApgVVrjwRPoieriHxx3eWFlVYLzK2SZM
-# xNihU9Cc7flTXIZLKzk2TzDXo6VHdQH3eWvpMHbkGBNVYb5coqHz2B0Wggh2lIZr
-# u5XmxOBrex0N1M8RZ8dH3wllFcxIU2zUFCVoFLVzudY60LnHUg==
+# AgEVMC8GCSqGSIb3DQEJBDEiBCApbLCxdV/taYF2nGc55yjqOMbmffkdDjZzp4HT
+# PDK9hTALBgkqhkiG9w0BAQEEggEAf/3Oi3FW3PneS3EZyOVb4k+KVRu6gzlcAKms
+# yl0wMeK9qzWKcubMLFWxHg+9zxoyuSAoqKU7oeVeEe3SwmVHGkf/mlzTmmNr1umr
+# 0fVQ7czdCTpY1b1Q5tCQA7zX7X+cMSfouWEMTrlBMvfeYEBf3GD86UH+3IOAtP7N
+# eCAXLF48CwcmuvtpE2i0eezo+j+I/ZMd2oyCTqlABZ+/kER+wXChgFOISLKsJIRJ
+# xzpFeb1K5ymVhf5COHLUljGhUfOiIYE99nroqk35TzSugmscZb2QUinubNaovg/8
+# 8mmUTwOpn3BjI1c/wVimZIfV2xgXqyiEYq2vunsWVKC9igI+Vg==
 # SIG # End signature block
