@@ -1,5 +1,8 @@
 # Get-latest-PS-Mac-Version  
 
+## Forward
+Many thanks to all the attendees of my "Make Your Own PowerShell Module" session at the 2026 PSU MacAdmins conference. They were the reason I thought of doing this module at all, and it was a really fun group to teach.
+
 ## Overview
 This module allows you to download the latest version of PowerShell for macOS from Microsoft's repository.  
   
